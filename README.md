@@ -1,97 +1,83 @@
-
 <div align="center">
 
-# Hi 👋, I'm Malhar Khandekar
+# Malhar Khandekar
 
-### Computer Engineering Student | Software Development & Machine Learning
+**Computer Engineering · Software Development · Machine Learning**
 
-🎓 B.Tech Computer Engineering @ VIIT Pune (2027)
+*Building intelligent software for real-world problems.*
 
-💼 Industry-Guided Major Project Intern @ Jio Labs
+VIIT Pune · B.Tech 2027 · Industry-guided major project at Jio Labs
 
-💡 Passionate about Machine Learning, Software Development & Cloud Technologies
+[![Projects](https://img.shields.io/badge/Featured_projects-183B66?style=flat-square&logo=github&logoColor=white)](#featured-work)
+[![Skills](https://img.shields.io/badge/Technical_skills-183B66?style=flat-square)](#technical-skills)
+[![Research](https://img.shields.io/badge/Research_%26_achievements-183B66?style=flat-square)](#research--achievements)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## Featured work
 
-- 🎓 Pursuing B.Tech in Computer Engineering at VIIT, Pune
-- 💼 Working on ThermalView at Jio Platforms (Jio Labs)
-- 🤖 Interested in AI, Machine Learning and Software Engineering
-- 🚀 Building practical projects using Python and modern technologies
-- 📚 Continuously learning and improving my technical skills
+### 01 · ThermalView
 
-## 🛠️ Tech Stack
+**Forecast-aware workload placement for data centres** · Team project
 
-**Programming Languages**
+Machine learning-based server temperature prediction, explainable placement recommendations and an operator console.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+| Forecasting | Placement |
+| :--- | :--- |
+| **8.7% lower MAE** at five minutes vs persistence | **14% less time above the thermal limit** at 1.5× load in simulation |
 
-**Machine Learning & Data Science**
+Evaluated on public M100 supercomputer telemetry. Placement results are from a calibrated simulator, not production deployment.
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+`Python` · `scikit-learn` · `Starlette` · `Docker` · `Prometheus` · `Grafana`
 
-**Cloud & DevOps — Currently Learning**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Database**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+[Explore repository](https://github.com/malharkhandekar/thermalview) · [Results and figures](https://github.com/malharkhandekar/thermalview/tree/main/results/figures)
 
 ---
 
-## 🚀 Featured Projects
+### 02 · Real-Time Sign Language Detection
 
-### 🔹 [ThermalView](https://github.com/malharkhandekar/thermalview)
-Predictive Thermal-Aware Workload Scheduling for Data-Center Infrastructure.
+**Computer vision for accessible communication** · Team project
 
-- Machine learning-based server temperature prediction
-- Public version evaluated on open M100 supercomputer telemetry; Redfish mapping included
-- Prometheus, Grafana and Docker Compose
-- **Team result:** 14% less time above the thermal limit in a calibrated simulator at 1.5× load compared with coolest-server-first placement.
-- [Original team repository](https://github.com/Shivamk0805/thermalview)
+Webcam-based sign recognition with EfficientNet-B0 static classifiers, landmark-based motion experiments and temporal smoothing.
 
-### 🔹 [Real-Time Sign Language Detection](https://github.com/malharkhandekar/sign-language-detector)
-- Webcam-based recognition using Python, OpenCV, MediaPipe and PyTorch
-- EfficientNet-B0 static recognition and separate landmark-based motion experiments
-- Research prototype for accessible communication
-- [Original team repository](https://github.com/Shivamk0805/sign-language-detector)
-- [Project demo](https://github.com/user-attachments/assets/c7bc7a52-f6e3-49f3-b10f-2752fc89190e)
+`Python` · `PyTorch` · `OpenCV` · `MediaPipe`
 
-### 🔹 Real Estate Marketplace
-- Developed using HTML, CSS, JavaScript and MySQL
-- User authentication and property search filters
-- Interactive maps and buyer-seller communication
+[Explore repository](https://github.com/malharkhandekar/sign-language-detector) · [Watch demo](https://github.com/user-attachments/assets/c7bc7a52-f6e3-49f3-b10f-2752fc89190e)
 
 ---
 
-## 🏆 Achievements
+### 03 · Real Estate Marketplace
 
-- 📄 Research paper presented at ICNEXTS'25
-- ©️ Software copyright registration for Eventastic
-- 📜 Python Certification - Udemy
-- 📜 CCNAv7 Introduction to Networks - Cisco
+Web application featuring authentication, property search filters, interactive maps and buyer-seller communication.
 
----
+`HTML` · `CSS` · `JavaScript` · `MySQL`
 
-## 📊 GitHub Statistics
+## Technical skills
+
+| Area | Technologies |
+| :--- | :--- |
+| Programming | Python · Java |
+| Machine learning & vision | PyTorch · TensorFlow · scikit-learn · OpenCV · MediaPipe |
+| Data | pandas · NumPy · MySQL |
+| Web | HTML · CSS · JavaScript |
+| Currently learning | AWS · Docker · Kubernetes · Linux |
+
+## Research & achievements
+
+- Research paper presented at ICNEXTS'25
+- Software copyright registration for Eventastic
+- Python certification — Udemy
+- CCNAv7 Introduction to Networks — Cisco
+
+## GitHub activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=malharkhandekar&show_icons=true&theme=tokyonight)
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=malharkhandekar&show_icons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malharkhandekar&layout=compact&theme=tokyonight)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malharkhandekar&layout=compact&theme=transparent&hide_border=true)
 
 </div>
 
@@ -99,6 +85,6 @@ Predictive Thermal-Aware Workload Scheduling for Data-Center Infrastructure.
 
 <div align="center">
 
-### ⭐ Thanks for visiting my GitHub profile!
+**Learning continuously. Building thoughtfully.**
 
 </div>
