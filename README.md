@@ -63,9 +63,9 @@ Predictive Thermal-Aware Workload Scheduling for Data-Center Infrastructure.
 - [Original team repository](https://github.com/Shivamk0805/thermalview)
 
 ### 🔹 [Real-Time Sign Language Detection](https://github.com/malharkhandekar/sign-language-detector)
-- Developed using Python, TensorFlow and OpenCV
-- SSD MobileNet V2 architecture
-- Custom dataset of 36 ISL gestures
+- Webcam-based recognition using Python, OpenCV, MediaPipe and PyTorch
+- EfficientNet-B0 static recognition and separate landmark-based motion experiments
+- Research prototype for accessible communication
 - [Original team repository](https://github.com/Shivamk0805/sign-language-detector)
 - [Project demo](https://github.com/user-attachments/assets/c7bc7a52-f6e3-49f3-b10f-2752fc89190e)
 
