@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio-header.svg" alt="Malhar Khandekar — Engineering intelligent systems" width="100%"/>
+<img src="assets/portfolio-header.svg?v=2" alt="Malhar Khandekar — Computer Engineering Student" width="100%"/>
 
 **Computer Engineering · VIIT Pune · Class of 2027**
 
