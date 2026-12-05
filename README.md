@@ -3,7 +3,7 @@
 
 # Hi 👋, I'm Malhar Khandekar
 
-### Computer Engineering Student | ML Enthusiast | Developer
+### Computer Engineering Student | Software Development & Machine Learning
 
 🎓 B.Tech Computer Engineering @ VIIT Pune (2027)
 
@@ -38,7 +38,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-**Cloud & DevOps**
+**Cloud & DevOps — Currently Learning**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -53,17 +53,21 @@
 
 ## 🚀 Featured Projects
 
-### 🔹 ThermalView
+### 🔹 [ThermalView](https://github.com/malharkhandekar/thermalview)
 Predictive Thermal-Aware Workload Scheduling for Data-Center Infrastructure.
 
 - Machine learning-based server temperature prediction
-- Redfish API and HPE iLO telemetry integration
+- Public version evaluated on open M100 supercomputer telemetry; Redfish mapping included
 - Prometheus, Grafana and Docker Compose
+- **Team result:** 14% less time above the thermal limit in a calibrated simulator at 1.5× load compared with coolest-server-first placement.
+- [Original team repository](https://github.com/Shivamk0805/thermalview)
 
-### 🔹 Real-Time Sign Language Detection
+### 🔹 [Real-Time Sign Language Detection](https://github.com/malharkhandekar/sign-language-detector)
 - Developed using Python, TensorFlow and OpenCV
 - SSD MobileNet V2 architecture
 - Custom dataset of 36 ISL gestures
+- [Original team repository](https://github.com/Shivamk0805/sign-language-detector)
+- [Project demo](https://github.com/user-attachments/assets/c7bc7a52-f6e3-49f3-b10f-2752fc89190e)
 
 ### 🔹 Real Estate Marketplace
 - Developed using HTML, CSS, JavaScript and MySQL
